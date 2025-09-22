@@ -10,7 +10,7 @@ const Sidebar = () => {
   return (
     <aside className="w-[250px] h-screen bg-slate-900 text-white flex flex-col shadow-xl">
       <div className="h-[60px] flex items-center justify-center border-b border-slate-700">
-        <h2 className="text-xl font-bold tracking-wide">MyPanel</h2>
+        <h2 className="text-xl font-bold ">Dashboard</h2>
       </div>
 
       <nav className="flex-1 p-4">
@@ -27,7 +27,7 @@ const Sidebar = () => {
                 <span className="absolute left-0 top-0 h-full w-[4px] bg-blue-500 rounded-r-lg"></span>
               )}
               <Home size={18} />
-              <span>Dashboard</span>
+              <span>Statistics</span>
             </Link>
           </li>
 
